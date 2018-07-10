@@ -1,1 +1,3 @@
-![](file:///C:/Users/Krishan.Verma/Desktop/Screenshot_20180710-131903_CustomNavigationDrawerWithActivity.jpg)Welcome to the CustomNavigationDrawerWithActivity wiki!
+![](https://github.com/itisksn/CustomNavigationDrawerWithActivity/blob/master/snapshots/Screenshot_20180710-131903_CustomNavigationDrawerWithActivity.jpg)
+
+![](https://github.com/itisksn/CustomNavigationDrawerWithActivity/blob/master/snapshots/Screenshot_20180710-131905_CustomNavigationDrawerWithActivity.jpg)
